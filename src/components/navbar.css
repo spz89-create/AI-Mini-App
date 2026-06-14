@@ -1,0 +1,23 @@
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:#1e3a8a;
+    color:white;
+}
+
+.navbar ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+.navbar button{
+    background:white;
+    color:#1e3a8a;
+    padding:10px 18px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
